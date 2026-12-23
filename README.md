@@ -45,7 +45,7 @@ Remember that every idea will also include the existing User schema.
 
 Come up with three potential project ideas:
 
-- Idea 1:
+- Idea 1:  Water tracking app.
 - Idea 2:
 - Idea 3:
 
